@@ -1,0 +1,85 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>KaiZookies | Dessert Shop in Provo, UT</title>
+<meta name="description" content="Warm cookies baked to order and topped with homemade ice cream. 12 signature KaiZookies, opening soon in Provo, Utah. Joy baked daily.">
+<meta property="og:title" content="KaiZookies | Opening soon in Provo"><meta property="og:description" content="Warm cookies baked to order, topped with homemade ice cream. Joy baked daily.">
+<meta property="og:image" content="https://oldevrgrn.github.io/kaizookies/img/og.jpg"><meta property="og:url" content="https://oldevrgrn.github.io/kaizookies/"><link rel="canonical" href="https://oldevrgrn.github.io/kaizookies/"><meta property="og:type" content="website"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="img/icon32.png"><link rel="apple-touch-icon" href="img/icon180.png"><meta name="theme-color" content="#FFE2C2">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0E9DB1;--peach:#FFE2C2;--sage:#D0DBD7;--cream:#F6EDE8;--ink:#1E1B19;--gold:#C9A34A}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Montserrat,system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.55}
+img{display:block;max-width:100%}a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 22px}
+nav{position:sticky;top:0;z-index:5;background:var(--cream);border-bottom:2px solid var(--ink)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:900;font-size:20px;text-decoration:none;letter-spacing:-.02em}
+.brand img{width:42px;border-radius:50%}
+.brand b{color:var(--teal)}
+nav .links a{font-weight:700;font-size:14px;text-decoration:none;margin-left:22px;text-transform:uppercase;letter-spacing:.06em}
+.btn{display:inline-block;background:var(--ink);color:#fff!important;padding:14px 24px;border-radius:999px;font-weight:800;text-decoration:none;text-transform:uppercase;letter-spacing:.06em;font-size:14px;border:0;cursor:pointer}
+.btn.t{background:var(--teal)}
+/* hero */
+.hero{background:var(--peach);position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;left:-10%;right:-10%;bottom:-120px;height:260px;background:var(--sage);border-radius:50% 50% 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.05fr 1fr;gap:40px;align-items:center;padding-top:56px;padding-bottom:90px;position:relative;z-index:1}
+.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.18em;font-size:13px;color:var(--teal)}
+h1{font-weight:900;font-size:clamp(48px,8vw,104px);line-height:.92;letter-spacing:-.04em;text-transform:uppercase;margin:14px 0 20px}
+h1 em{font-style:normal;color:var(--teal);display:block}
+.hero p.lead{font-size:19px;max-width:30ch;font-weight:500;margin-bottom:28px}
+.hero .photo{position:relative}
+.hero .photo img{border-radius:28px;transform:rotate(2deg);box-shadow:14px 14px 0 var(--ink)}
+.sticker{position:absolute;left:-26px;bottom:34px;background:var(--teal);color:#fff;width:132px;height:132px;border-radius:50%;display:grid;place-items:center;text-align:center;font-weight:900;text-transform:uppercase;font-size:15px;line-height:1.1;transform:rotate(-12deg)}
+section{padding:84px 0}
+h2{font-weight:900;font-size:clamp(34px,5vw,58px);line-height:1;letter-spacing:-.03em;text-transform:uppercase}
+.sub{font-size:18px;max-width:46ch;margin-top:14px;font-weight:500}
+/* menu */
+#menu{background:var(--sage)}
+.menuhead{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:40px}
+.menu{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:28px 22px}
+.m img{aspect-ratio:4/5;object-fit:cover;border-radius:18px;background:var(--cream)}
+.m h3{font-weight:800;text-transform:uppercase;font-size:17px;margin:14px 0 4px;letter-spacing:-.01em}
+.m h3 span{color:var(--teal);margin-right:8px;font-size:13px}
+.m p{font-size:13.5px;color:#3c3733}
+/* sorry strip */
+.sorry{background:var(--cream)}
+.sorry .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:36px}
+.sorry .grid img{border-radius:14px;aspect-ratio:4/5;object-fit:cover}
+.sorry .grid img:nth-child(even){margin-top:40px}
+/* story */
+.story{background:var(--ink);color:var(--cream)}
+.story .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:56px;align-items:center}
+.story img{border-radius:24px}
+.story h2{color:var(--peach)}
+.story p{font-size:18px;margin-top:18px;max-width:52ch}
+.story p.big{font-size:22px;font-weight:700;color:#fff}
+.story .heart{color:var(--teal);font-weight:800}
+/* visit */
+.visit{background:var(--peach);text-align:center}
+.visit .card{max-width:640px;margin:0 auto}
+.visit p{font-size:18px;margin:16px auto 28px;max-width:40ch}
+form{display:flex;gap:10px;max-width:480px;margin:0 auto 18px;flex-wrap:wrap;justify-content:center}
+input{flex:1 1 240px;padding:14px 18px;border-radius:999px;border:2px solid var(--ink);font:inherit;background:#fff}
+.small{font-size:14px}
+footer{background:var(--cream);padding:34px 0;font-size:13px;border-top:2px solid var(--ink)}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:900px){.menu{grid-template-columns:repeat(2,1fr)}.hero .wrap,.story .wrap{grid-template-columns:1fr}.sorry .grid{grid-template-columns:repeat(2,1fr)}nav .links a:not(.btn){display:none}.hero .photo{max-width:440px;margin:0 auto}}
+@media(max-width:420px){.m p{font-size:12.5px}.menu{gap:22px 14px}.m h3{font-size:15px}}
+</style></head><body>
+<nav><div class="wrap"><a class="brand" href="#"><img src="img/icon180.png" alt="KaiZookies logo">Kai<b>Zookies</b></a><div class="links"><a href="#menu">Menu</a><a href="#story">Our story</a><a class="btn t" href="#visit">Get the date</a></div></div></nav>
+<header class="hero"><div class="wrap"><div><div class="kicker">Provo, Utah &middot; Opening soon</div><h1>Joy baked <em>daily.</em></h1><p class="lead">A warm cookie, baked to order, topped with homemade ice cream. Twelve ways.</p><a class="btn" href="#menu">See the menu</a></div>
+<div class="photo"><img src="img/p0_0.jpg" alt="A warm KaiZookie topped with ice cream and caramel"><div class="sticker">Doors open soon</div></div></div></header>
+<section id="menu"><div class="wrap"><div class="menuhead"><div><div class="kicker">The signature menu</div><h2>Meet the 12</h2></div><p class="sub">Each one a warm cookie baked to order and topped with homemade ice cream. Which one are you ordering first?!</p></div>
+<ul class="menu"><li class="m"><img src="img/p2_9.jpg" alt="Classic KaiZookie" loading="lazy"><h3><span>01</span>Classic</h3><p>Classic cookie dough with milk chocolate chunks, vanilla ice cream, topped with chocolate sauce and chocolate flakes</p></li><li class="m"><img src="img/p2_10.jpg" alt="Birthday Cake KaiZookie" loading="lazy"><h3><span>02</span>Birthday Cake</h3><p>Sugar cookie dough with sprinkles, Birthday Cake ice cream, topped with sprinkles, whipped cream, and frosting sauce</p></li><li class="m"><img src="img/p2_11.jpg" alt="Health Nut KaiZookie" loading="lazy"><h3><span>03</span>Health Nut</h3><p>High-protein sugar-free cookie dough with dark chocolate chunks and almond slices, protein vanilla ice cream, topped with chocolate syrup</p></li><li class="m"><img src="img/p2_12.jpg" alt="Strawberry Cheesecake KaiZookie" loading="lazy"><h3><span>04</span>Strawberry Cheesecake</h3><p>Graham cracker dough with cream cheese chunks, vanilla ice cream, topped with strawberries, cheesecake whipped cream, and graham streusel</p></li><li class="m"><img src="img/p2_13.jpg" alt="Sourdough Chocolate Chip KaiZookie" loading="lazy"><h3><span>05</span>Sourdough Chocolate Chip</h3><p>Sourdough cookie dough with milk chocolate chunks, vanilla ice cream, topped with chocolate sauce and chocolate flakes</p></li><li class="m"><img src="img/p2_2.jpg" alt="Chocolate Turtle KaiZookie" loading="lazy"><h3><span>06</span>Chocolate Turtle</h3><p>Chocolate brownie cookie dough with chocolate Heath toffee bits, vanilla ice cream, topped with fudge and caramel sauce and pecans</p></li><li class="m"><img src="img/p2_3.jpg" alt="S'mores KaiZookie" loading="lazy"><h3><span>07</span>S'mores</h3><p>Graham cracker dough with milk chocolate chunks and marshmallows, vanilla ice cream, topped with chocolate sauce and graham cracker dust</p></li><li class="m"><img src="img/p2_4.jpg" alt="Salted Caramel KaiZookie" loading="lazy"><h3><span>08</span>Salted Caramel</h3><p>Brown sugar cookie dough with toffee pieces, vanilla ice cream, topped with salted caramel sauce and flaky sea salt</p></li><li class="m"><img src="img/p2_5.jpg" alt="Biscoff KaiZookie" loading="lazy"><h3><span>09</span>Biscoff</h3><p>Biscoff dough with milk chocolate chunks, Biscoff cookies and butter, vanilla ice cream, topped with chocolate sauce, Biscoff butter and crumble</p></li><li class="m"><img src="img/p2_6.jpg" alt="Cinnamon Roll KaiZookie" loading="lazy"><h3><span>10</span>Cinnamon Roll</h3><p>Snickerdoodle cookie dough, vanilla ice cream, topped with cinnamon roll sauce and cinnamon</p></li><li class="m"><img src="img/p2_7.jpg" alt="Cookies 'n Cream KaiZookie" loading="lazy"><h3><span>11</span>Cookies 'n Cream</h3><p>Chocolate cookies 'n cream cookie dough with white chocolate chips and Oreos, vanilla ice cream, topped with chocolate Oreo sauce</p></li><li class="m"><img src="img/p2_8.jpg" alt="Raspberry Crème Brûlée KaiZookie" loading="lazy"><h3><span>12</span>Raspberry Crème Brûlée</h3><p>Graham cracker cookie dough with torched sugar, caramel honeycomb ice cream, topped with raspberry sauce and fresh raspberries</p></li></ul></div></section>
+<section class="sorry"><div class="wrap"><h2>We&rsquo;re so sorry&hellip;</h2><p class="sub">For making you crave a warm cookie with ice cream when we&rsquo;re not even open yet. But isn&rsquo;t that why you follow us?</p>
+<div class="grid"><img src="img/p0_1.jpg" alt="KaiZookie close up" loading="lazy"><img src="img/p0_2.jpg" alt="KaiZookie with caramel" loading="lazy"><img src="img/p4_0.jpg" alt="Digging into a KaiZookie" loading="lazy"><img src="img/p0_3.jpg" alt="Thought so, see you soon" loading="lazy"></div></div></section>
+<section class="story" id="story"><div class="wrap"><img src="img/p1_0.jpg" alt="The KaiZookies family with their desserts" loading="lazy"><div><div class="kicker">The heart behind the name</div><h2>Every great business has a story.</h2>
+<p class="big">This one has a little extra meaning.</p>
+<p>What started as a way to honor our daughter has grown into something much bigger than a dessert shop.</p>
+<p>We wanted a place where everyone feels welcomed, valued, and included. That&rsquo;s why we&rsquo;re building a team that creates jobs for people who are neurodivergent or have developmental disabilities. <span class="heart">Everyone deserves a chance to work, build confidence, and feel like they belong.</span></p>
+<p>Yes, you&rsquo;ll find delicious desserts here. You&rsquo;ll also find a story rooted in family, love, inclusion, and purpose.</p></div></div></section>
+<section class="visit" id="visit"><div class="wrap card"><div class="kicker">Opening soon in Provo</div><h2>Be first in line.</h2><p>We&rsquo;re putting the finishing touches on the shop. Leave your email and we&rsquo;ll tell you the day the doors open.</p>
+<form action="mailto:?subject=KaiZookies%20opening%20day" method="post" enctype="text/plain" onsubmit="alert('Thanks! We will let you know the day we open.');"><input type="email" name="email" placeholder="you@email.com" required aria-label="Email"><button class="btn" type="submit">Tell me</button></form>
+<p class="small">Or follow along for the date: <a href="https://www.instagram.com/kaizookies/" target="_blank" rel="noopener"><b>@kaizookies</b> on Instagram</a></p></div></section>
+<footer><div class="wrap"><span>&copy; 2026 KaiZookies &middot; Provo, Utah</span><span>Demo site built by EVRGRN Digital</span></div></footer>
+</body></html>
